@@ -1,0 +1,27 @@
+{
+  "corporeal": {
+    "units": ["skeleton", "zombie", "ghoul"],
+    "color": [200, 150, 100],
+    "name": "Corporeal"
+  },
+  "intangible": {
+    "units": ["ghost", "specter", "shadow"],
+    "color": [150, 150, 200],
+    "name": "Intangible"
+  },
+  "bestial": {
+    "units": ["gravehound", "bone_wolf"],
+    "color": [100, 150, 100],
+    "name": "Bestial"
+  },
+  "cursed": {
+    "units": ["wight", "lich"],
+    "color": [150, 100, 150],
+    "name": "Cursed"
+  },
+  "arcane": {
+    "units": ["bone_totem", "golem"],
+    "color": [200, 200, 100],
+    "name": "Arcane"
+  }
+}

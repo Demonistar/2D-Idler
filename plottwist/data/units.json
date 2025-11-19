@@ -1,0 +1,125 @@
+{
+  "skeleton": {
+    "cost": {"bones": 5},
+    "hp": 10,
+    "damage": 2,
+    "speed": 2,
+    "craft_time": 1,
+    "branch": "corporeal"
+  },
+  "ghost": {
+    "cost": {"souls": 3},
+    "hp": 5,
+    "damage": 1,
+    "fear_aura": 3,
+    "speed": 3,
+    "craft_time": 2,
+    "branch": "intangible"
+  },
+  "zombie": {
+    "cost": {"bones": 8, "essence": 1},
+    "hp": 15,
+    "damage": 3,
+    "speed": 1,
+    "craft_time": 3,
+    "branch": "corporeal"
+  },
+  "ghoul": {
+    "cost": {"bones": 12, "souls": 2},
+    "hp": 20,
+    "damage": 4,
+    "speed": 2,
+    "craft_time": 4,
+    "branch": "corporeal"
+  },
+  "specter": {
+    "cost": {"souls": 5, "essence": 2},
+    "hp": 8,
+    "damage": 2,
+    "fear_aura": 5,
+    "speed": 4,
+    "craft_time": 3,
+    "branch": "intangible"
+  },
+  "shadow": {
+    "cost": {"souls": 8, "essence": 3},
+    "hp": 6,
+    "damage": 3,
+    "fear_aura": 7,
+    "speed": 5,
+    "craft_time": 4,
+    "branch": "intangible"
+  },
+  "gravehound": {
+    "cost": {"bones": 10, "souls": 3},
+    "hp": 12,
+    "damage": 3,
+    "speed": 4,
+    "craft_time": 3,
+    "branch": "bestial"
+  },
+  "bone_wolf": {
+    "cost": {"bones": 15, "souls": 5},
+    "hp": 18,
+    "damage": 5,
+    "speed": 5,
+    "craft_time": 5,
+    "branch": "bestial"
+  },
+  "wight": {
+    "cost": {"bones": 20, "souls": 10, "essence": 5},
+    "hp": 30,
+    "damage": 6,
+    "speed": 2,
+    "craft_time": 8,
+    "branch": "cursed"
+  },
+  "lich": {
+    "cost": {"bones": 30, "souls": 20, "essence": 10},
+    "hp": 40,
+    "damage": 8,
+    "speed": 2,
+    "craft_time": 12,
+    "branch": "cursed"
+  },
+  "bone_totem": {
+    "cost": {"bones": 25, "essence": 8},
+    "hp": 35,
+    "damage": 4,
+    "speed": 1,
+    "craft_time": 10,
+    "branch": "arcane"
+  },
+  "golem": {
+    "cost": {"bones": 40, "essence": 15},
+    "hp": 50,
+    "damage": 7,
+    "speed": 1,
+    "craft_time": 15,
+    "branch": "arcane"
+  },
+  "peasant": {
+    "cost": {},
+    "hp": 10,
+    "damage": 1,
+    "speed": 2,
+    "craft_time": 0,
+    "branch": "human"
+  },
+  "guard": {
+    "cost": {},
+    "hp": 20,
+    "damage": 3,
+    "speed": 2,
+    "craft_time": 0,
+    "branch": "human"
+  },
+  "knight": {
+    "cost": {},
+    "hp": 35,
+    "damage": 5,
+    "speed": 2,
+    "craft_time": 0,
+    "branch": "human"
+  }
+}
